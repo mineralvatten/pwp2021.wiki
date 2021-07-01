@@ -28,11 +28,11 @@ In this section we are going to evaluate also the project management
 ---
 <details>
 <summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 7.5 points)</strong>
+:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 4.5 points)</strong>
 </summary>
 
 <bloquote>
-You can get a maximum of 4.5 points after completing the Analysis and Reflection section. In addition you can get up to 3.0 points due to correct Project management. More detailed evaluation is provided after each heading.
+You can get a maximum of 4.5 points after completing the Analysis and Reflection section.
 </bloquote>
 
 </details>
@@ -194,40 +194,6 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
-# Project management
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Project management</strong>
-</summary>
-
-<bloquote>
-This section should not contain anything. Just be sure that meeting notes and resource allocation are up to date
-</bloquote>
-
-</details>
-
----
-
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 3.0 points)</strong>
-</summary>
-
-<bloquote>
-<ul>
-	<li>Resource allocation was filled for all deadlines: <strong>0.5</strong></li>
-	<li>Good meeting notes were taken during each meeting <strong>1.5</strong></li>
-	<li>Good time management during the whole course <strong>1.0</strong></li>
-</ul>
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *You do not need to write anything here. Just be sure that your meeting notes and resource allocation are up to date*
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
